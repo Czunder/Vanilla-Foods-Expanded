@@ -1,0 +1,101 @@
+{
+    "Fluid_Name_VFX_CreamSoda": "Vaníliás szóda",
+    "Fluid_Name_VFX_LemonSoda": "Citromos üdítő",
+    "Fluid_Name_VFX_LemonLimeSoda": "Citrom-lime üdítő",
+    "Fluid_Name_VFX_OrangeSoda": "Narancsos üdítő",
+    "Fluid_Name_VFX_VanillaCola": "Vaníliás kóla",
+    "Fluid_Name_VFX_CherryCola": "Cseresznyés kóla",
+    "Fluid_Name_VFX_RootBeer": "Gyökérsör",
+
+    "Fluid_Name_VFX_SportsBerryBlast": "Erdei gyümölcsös sportital",
+    "Fluid_Name_VFX_SportsFruitPunch": "Gyümölcspuncs sportital",
+    "Fluid_Name_VFX_SportsGrape": "Szőlős sportital",
+    "Fluid_Name_VFX_SportsLemonLime": "Citrom-lime sportital",
+    "Fluid_Name_VFX_SportsOrange": "Narancsos sportital",
+    "Fluid_Name_VFX_SportsMelon": "Dinnyés sportital",
+    "Fluid_Name_VFX_SportsWhiteCherry": "Fehércseresznyés sportital",
+
+    "Fluid_Name_VFX_GrapefruitJuice": "Grépfrútlé",
+    "Fluid_Name_VFX_PineappleJuice": "Ananászlé",
+    "Fluid_Name_VFX_TropicalJuice": "Trópusi gyümölcslé",
+    "Fluid_Name_VFX_PruneJuice": "Aszalt szilvalé",
+
+    "Fluid_Name_VFX_SweetTea": "Édes jeges tea",
+    "Fluid_Name_VFX_LemonTea": "Citromos jeges tea",
+    "Fluid_Name_VFX_GreenTea": "Zöld jeges tea",
+    "Fluid_Name_VFX_PeachTea": "Őszibarackos jeges tea",
+    "Fluid_Name_VFX_RaspberryTea": "Málnás jeges tea",
+
+    "Fluid_Name_VFX_LemonadeDrink": "Limonádé",
+    "Fluid_Name_VFX_PinkLemonadeDrink": "Rózsaszín limonádé",
+    "Fluid_Name_VFX_CherryDrink": "Cseresznyeízű ital",
+    "Fluid_Name_VFX_GrapeDrink": "Szőlőízű ital",
+    "Fluid_Name_VFX_FruitPunchDrink": "Gyümölcspuncs ital",
+
+    "Fluid_Name_VFX_CoffeeCreamerOriginal": "Natúr kávékrém",
+    "Fluid_Name_VFX_CoffeeCreamerFrenchVanilla": "Francia vaníliás kávékrém",
+    "Fluid_Name_VFX_CoffeeCreamerHazelnut": "Mogyorós kávékrém",
+    "Fluid_Name_VFX_CoffeeCreamerIrishCream": "Írkrémes kávékrém",
+    "Fluid_Name_VFX_CoffeeCreamerAlmond": "Mandulás kávékrém",
+
+    "Fluid_Name_VFX_SoyMilk": "Szójatej",
+    "Fluid_Name_VFX_ChocolateMilk": "Csokoládés tej",
+    "Fluid_Name_VFX_StrawberryMilk": "Epres tej",
+    "Fluid_Name_VFX_BananaMilk": "Banános tej",
+
+    "Fluid_Name_VFX_VanillaProteinShake": "Vaníliás fehérjeturmix",
+    "Fluid_Name_VFX_VanillaProteinShakeCowMilk": "Vaníliás fehérjeturmix",
+    "Fluid_Name_VFX_VanillaProteinShakeSheepMilk": "Vaníliás fehérjeturmix",
+    "Fluid_Name_VFX_VanillaProteinShakeSoyMilk": "Vaníliás fehérjeturmix",
+
+    "Fluid_Name_VFX_ChocolateProteinShake": "Csokoládés fehérjeturmix",
+    "Fluid_Name_VFX_ChocolateProteinShakeCowMilk": "Csokoládés fehérjeturmix",
+    "Fluid_Name_VFX_ChocolateProteinShakeSheepMilk": "Csokoládés fehérjeturmix",
+    "Fluid_Name_VFX_ChocolateProteinShakeSoyMilk": "Csokoládés fehérjeturmix",
+
+    "Fluid_Name_VFX_StrawberryProteinShake": "Epres fehérjeturmix",
+    "Fluid_Name_VFX_StrawberryProteinShakeCowMilk": "Epres fehérjeturmix",
+    "Fluid_Name_VFX_StrawberryProteinShakeSheepMilk": "Epres fehérjeturmix",
+    "Fluid_Name_VFX_StrawberryProteinShakeSoyMilk": "Epres fehérjeturmix",
+
+    "Fluid_Name_VFX_BananaProteinShake": "Banános fehérjeturmix",
+    "Fluid_Name_VFX_BananaProteinShakeCowMilk": "Banános fehérjeturmix",
+    "Fluid_Name_VFX_BananaProteinShakeSheepMilk": "Banános fehérjeturmix",
+    "Fluid_Name_VFX_BananaProteinShakeSoyMilk": "Banános fehérjeturmix",
+  
+    "Fluid_Name_VFX_CabernetSauvignon": "Cabernet Sauvignon",
+    "Fluid_Name_VFX_Merlot": "Merlot",
+    "Fluid_Name_VFX_PinotNoir": "Pinot Noir",
+    "Fluid_Name_VFX_Chardonnay": "Chardonnay",
+    "Fluid_Name_VFX_SauvignonBlanc": "Sauvignon Blanc",
+    "Fluid_Name_VFX_PinotGris": "Szürkebarát",
+    "Fluid_Name_VFX_Riesling": "Rizling",
+
+    "Fluid_Name_VFX_AmericanLightLager": "Amerikai világos láger",
+    "Fluid_Name_VFX_AmericanLager": "Amerikai láger",
+    "Fluid_Name_VFX_Pilsner": "Pilsner",
+    "Fluid_Name_VFX_ViennaLager": "Bécsi láger",
+    "Fluid_Name_VFX_PaleAle": "Pale Ale",
+    "Fluid_Name_VFX_AmberAle": "Amber Ale",
+    "Fluid_Name_VFX_Porter": "Porter",
+    "Fluid_Name_VFX_Stout": "Stout",
+    "Fluid_Name_VFX_AmericanWheatBeer": "Amerikai búzasör",
+
+    "Fluid_Container_SmallCanTin": "Kis konzervdoboz",
+    "Fluid_Container_PlasticPitcher": "Műanyag kancsó",
+    "Fluid_Container_VFX_SportsDrink": "Sportitalos palack",
+    "Fluid_Container_VFX_IcedTeaBottle": "Jegesteás palack",
+    "Fluid_Container_ProteinShaker": "Fehérjeturmix-shaker",
+    "Fluid_Container_MilkshakeGlass": "Turmixospohár",
+    "Fluid_Container_VFX_CoffeeCreamerBottle": "Kávékrémes flakon",
+    "Fluid_Container_VFX_MilkBottle": "Italkarton",
+    "Fluid_Container_SmallCarton": "Kis italkarton",
+
+    "Fluid_Name_VFX_HomemadeBeer": "Házi sör",
+    "Fluid_Name_VFX_HomemadeWine": "Házi bor",
+
+    "Fluid_Container_EmptyJamJar": "Lekvárosüveg",
+    "Fluid_Container_SmallJar": "Kis befőttesüveg",
+
+    "Fluid_Name_VFX_Ice": "Jég"
+}

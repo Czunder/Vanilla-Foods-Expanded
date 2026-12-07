@@ -1,0 +1,25 @@
+{
+	"IGUI_AnimalMeat_BeefBrisket": "Marhaszegy",
+	"IGUI_AnimalMeat_BeefShortRibs": "Marha oldalas",
+	"IGUI_AnimalMeat_BeefShank": "Marhalábszár",
+	"IGUI_AnimalMeat_VealCutlet": "Borjúszelet",
+	"IGUI_AnimalMeat_PorkBelly": "Sertéshas",
+	"IGUI_AnimalMeat_PorkRibs": "Sertésoldalas",
+    
+	"IGUI_VFX_CheeseName_Brie_Aged": "Brie sajt - Házi (érlelt)",
+	"IGUI_VFX_CheeseName_Camembert_Aged": "Camembert sajt - Házi (érlelt)",
+	"IGUI_VFX_CheeseName_Swiss_Aged": "Ementáli sajtkorong - Házi (érlelt)",
+	"IGUI_VFX_CheeseName_Cheddar_Mild": "Cheddar sajtkorong - Házi (lágy)",
+	"IGUI_VFX_CheeseName_Cheddar_Medium": "Cheddar sajtkorong - Házi (közepesen érett)",
+	"IGUI_VFX_CheeseName_Cheddar_Sharp": "Cheddar sajtkorong - Házi (érett)",
+	"IGUI_VFX_CheeseName_Cheddar_ExtraSharp": "Cheddar sajtkorong - Házi (extra érett)",
+	"IGUI_VFX_CheeseName_Blue_Aged": "Kéksajtkorong - Házi (érlelt)",
+	"IGUI_VFX_CheeseName_Feta_Soft": "Feta sajt - Házi (lágy)",
+	"IGUI_VFX_CheeseName_Feta_Firm": "Feta sajt - Házi (kemény)",
+	"IGUI_VFX_CheeseName_Parmesan_Aged": "Parmezán sajtkorong - Házi (érlelt)",
+
+    "IGUI_CraftingCategories_Baking": "Sütés",
+
+    "IGUI_VFX_CakeLitCandle": "%1 (Égő gyertyával)",
+    "IGUI_VFX_CakeLitCandles": "%1 (Égő gyertyákkal)"
+}

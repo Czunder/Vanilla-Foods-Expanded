@@ -1,0 +1,46 @@
+{
+    "Tooltip_VFX_Recipe_MeatCooked": "A húst meg kell sütni vagy főzni, mielőtt a recepthez adnád.",
+    "Tooltip_VFX_Recipe_RiceCooked": "A rizst meg kell főzni, mielőtt a recepthez adnád.",
+    "Tooltip_VFXRavioliTortellini": "Elkészítéséhez tölts meg egy nyeles lábast vagy fazekat vízzel, majd add hozzá a friss tésztát.",
+
+    "Tooltip_VFXSourdoughStarter": "Etetni kell naponta liszttel és vízzel, hogy friss maradjon.",
+    "Tooltip_VFXSourdoughStarterUnfed": "Adj hozzá lisztet és vizet a felfrissítéséhez, különben egy nap alatt elpusztul.",
+    "Tooltip_VFXSourdoughStarterDead": "Elhanyagoltad a kovászt, ezért elpusztult. Öntsd ki, és próbáld újra.",
+
+    "Tooltip_VFXVinegarStarter": "Keverd össze alkohollal, befőttesüveggel és tetővel a házi ecet elkészítéséhez.",
+    "Tooltip_VFXVinegarFermenting30": "30 napig kell erjednie.",
+    "Tooltip_VFXVinegarFermenting60": "60 napig kell erjednie.",
+    "Tooltip_VFXVinegarFermenting90": "90 napig kell erjednie.",
+    "Tooltip_VFXHomemadeVinegar": "Felhasználható házi ecet készítéséhez.",
+
+    "Tooltip_VFXYeastStarterFermenting": "5 napig kell erjednie.",
+    "Tooltip_VFXYeastStarter": "Etetni kell kétnaponta cukorral és vízzel, hogy friss maradjon.",
+    "Tooltip_VFXYeastStarterUnfed": "Adj hozzá cukrot és vizet a felfrissítéséhez, különben két nap alatt elpusztul.",
+    "Tooltip_VFXYeastStarterDead": "Elhanyagoltad az élesztőkovászt, ezért elpusztult. Öntsd ki, és próbáld újra. Házi ecet készítéséhez is felhasználható.",
+
+    "Tooltip_VFXCookSugarBeetPulp": "Főzd meg, hogy egy fazék cukorrépa-szirupot kapj.",
+    "Tooltip_VFXCookSugarBeetSyrup": "Főzd meg, hogy egy fazék melaszt kapj.",
+
+    
+    "Tooltip_VFXCookMash": "Főzd meg, hogy egy fazék sörlevet kapj.",
+    "Tooltip_VFXBeerPrepFermenting": "7 napig kell erjednie.",
+    "Tooltip_VFXPressBottle": "Használj kézi kupakolót az üveg lezárásához.",
+    "Tooltip_VFXHomemadeBeerFermenting": "5 napig kell erjednie.",
+
+    "Tooltip_VFXWinePrepFermenting": "14 napig kell erjednie.",
+
+    "Tooltip_VFXEvaporatedMilk": "Főzd meg, hogy egy fazék sűrített tejet kapj.",
+    "Tooltip_VFXCottageCheese": "Főzd meg, hogy egy fazék túróalvadékot kapj.",
+    "Tooltip_VFXCheeseAge": "A sajt érlelése növeli a minőségét.",
+    "Tooltip_VFXStarterMesophilic": "Felhasználható krémsajt, feta és cheddar sajt készítéséhez.",
+    "Tooltip_VFXStarterThermophilic": "Felhasználható joghurt és mozzarella készítéséhez.",
+    "Tooltip_VFXStarterSwiss": "Felhasználható ementáli sajt készítéséhez.",
+    "Tooltip_VFX_StarterParmesan": "Felhasználható parmezán sajt készítéséhez.",
+    "Tooltip_VFXStarterFrench": "Felhasználható brie és camembert sajt készítéséhez.",
+    "Tooltip_VFXStarterBlue": "Felhasználható kéksajt készítéséhez.",
+
+    "Tooltip_VFXTomatoPulpPot": "Főzd meg, hogy egy fazék sűrített paradicsomot kapj.",
+
+    "Tooltip_VFX_AddCakeCandles": "5 darab nem használt születésnapi gyertya szükséges hozzá.",
+    "Tooltip_VFX_AddCakeCandle": "Részben elhasznált születésnapi gyertyák is használhatók."
+}
